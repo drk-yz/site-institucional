@@ -7,3 +7,8 @@
 h1{
     text-align: center;
 }
+p{
+    padding: 10px;
+    margin-left: 30%;
+    margin-right: 30%;
+}
