@@ -13,9 +13,17 @@ p{
     margin-left: 30%;
     margin-right: 30%;
     margin-top: 15px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
+}
+
+ul.p{
+    margin-bottom: 5px
 }
 
 li{
     text-align: center;
+}
+
+ul{
+    margin-bottom: 20px;
 }
